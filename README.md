@@ -22,8 +22,8 @@ Expansion to basic claude itch research skill - fetches xml pages directly and c
 ## Prior art and sources
 
 - [ ] read chimi-scraper (npm)
-- [ ] read https://jeffzzq.itch.io/work-life/devlog/788676/work-life-22-tags-on-itch
-- [ ] check / read https://dominosxpizza.itch.io/itchio-popular-pages-dataset as opposed to grabbing itch xml
+- [x] read https://jeffzzq.itch.io/work-life/devlog/788676/work-life-22-tags-on-itch
+- [x] check / read https://dominosxpizza.itch.io/itchio-popular-pages-dataset as opposed to grabbing itch xml
 
 https://github.com/piqoni/matcha
 https://github.com/yinan-c/rss-gpt
