@@ -21,15 +21,25 @@ Expansion to basic claude itch research skill - fetches xml pages directly and c
 
 ## Prior art and sources
 
-- [ ] read chimi-scraper (npm)
-- [ ] read https://jeffzzq.itch.io/work-life/devlog/788676/work-life-22-tags-on-itch
-- [ ] check / read https://dominosxpizza.itch.io/itchio-popular-pages-dataset as opposed to grabbing itch xml
+### Other rss / Atom scraper repos integrating AI
+__Prior art__
 
-https://github.com/piqoni/matcha
-https://github.com/yinan-c/rss-gpt
+- https://github.com/piqoni/matcha
+- https://github.com/yinan-c/rss-gpt
+
 https://hiimmuc.github.io/projects/ai-digest-daily/
+- [ ] less relevant to goals here, check saving and deduping mechanism though
+
 https://awesome.ecosyste.ms/projects/github.com%2Feyeseast%2Ffeed-to-sqlite
-https://githubnext.com/projects/flat-data/
-https://www.pkgstats.com/pkg:@witchpot/steamboard-mcp
-https://glama.ai/mcp/servers/GC108/steamforecast-mcp
-https://tmhsdigital.github.io/Steam-Cursor-Plugin/
+- very relevant, a portion of this repo's goals, fork?
+- [ ] sec review
+
+### Steam mcp and skill
+
+https://github.com/TMHSDigital/steam-mcp
+- [ ] TODO validate security before pointing others towards using this mcp
+
+### Basic Report and Manual Analysis on game performance looking at tags
+
+https://jeffzzq.itch.io/work-life/devlog/788676/work-life-22-tags-on-itch
+
