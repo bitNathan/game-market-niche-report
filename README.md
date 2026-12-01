@@ -38,6 +38,7 @@ https://awesome.ecosyste.ms/projects/github.com%2Feyeseast%2Ffeed-to-sqlite
 
 https://github.com/TMHSDigital/steam-mcp
 - [ ] TODO validate security before pointing others towards using this mcp
+- sec validation low priority, we can use graphQL MCP above without this
 
 ### Basic Report and Manual Analysis on game performance looking at tags
 
