@@ -1,0 +1,41 @@
+name: Daily game report
+
+on:
+  schedule:
+    - cron: "17 12 * * *" # daily, UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-report
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - run: python -m gameReport
+
+      - name: Commit appended data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/data.jsonl
+          if git diff --cached --quiet; then
+            echo "::error::No data was appended; check the request errors above"
+            exit 1
+          fi
+          git commit -m "data: daily collection $(date -u +%F)"
+          git pull --rebase
+          git push

@@ -1,10 +1,35 @@
 # Readme
 
-Generate a report on indie game trends, market state, and niches; then report how a proposed game ties into this status.
+Generate a report on indie game trends, market state, and niches.
 
-Expansion to basic claude itch research skill - fetches xml pages directly and compares to an existing claude doc each day
+__Claude Integration:__ _(proposed if an agent is pointed at  this repo)_
+- Generate a blog style report based on the information in `data/`.
+- OR report on how a proposed game ties into this status.
+
+__Minimal Claude Version:__ _i.e. a minimal version of this project_
+- Grabs itch xml pages and rss feeds manually and add rolling reports to a canvas daily
+
+## Status
+
+- __Working:__ fetches itch.io XML feeds and appends them to JSONL, with a GitHub Actions workflow for daily runs
+- __Planned:__ aggregate stats, dashboard, `.db` release, Claude skills, Steam and news sources, and parsing of HTML / JSON endpoints
+
+## Quick start
+
+Requires Python 3.11+. Run from the repo root.
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+mkdir -p data
+python -m gameReport
+```
+
+Output is appended to `data/data.jsonl` (set in `config.toml`), one record per feed: `{"timestamp", "url", "data"}`. Set `GAME_REPORT_CONFIG` to use another config file.
 
 ## Architecture
+
+Target design; see [docs/DESIGN.md](docs/DESIGN.md) for details and open decisions.
 
 - Use python scripts to grab rss / Atom feeds and API endpoints for stats
 - run using github actions
