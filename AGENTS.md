@@ -12,8 +12,10 @@ Collects itch.io game feeds for market and niche reporting.
 
 ## Commands
 - Run: `python -m gameReport` (from the repo root; makes live requests and appends data)
+- Lint: `flake8`
 
 ## Rules
+- Required for every change: `flake8` must pass with no errors
 - Keep a delay between requests to itch.io and follow its robots.txt
 - Don't hand-edit files in `data/`
 - No tests yet

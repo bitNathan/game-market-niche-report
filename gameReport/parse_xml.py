@@ -1,6 +1,8 @@
 import xml.etree.ElementTree as ET
 
-# TODO parse into standardized format for checking diffs across sources and storing to .db for later queries efficiently
+
+# TODO parse into standardized format for checking diffs across sources and
+# storing to .db for later queries efficiently
 def parse_xml_to_dict(xml: str) -> dict:
     """Convert an XML document into nested dicts keyed by tag name.
 

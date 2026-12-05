@@ -1,5 +1,6 @@
 
-# TODO not sure if storing these as lists is the best way I could structure this, but we will be looping over  them
+# TODO not sure if storing these as lists is the best way I could structure
+# this, but we will be looping over  them
 
 # ── DAILY: Popular (rank signal) ──
 POPULAR = [
