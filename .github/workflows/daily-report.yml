@@ -2,7 +2,7 @@ name: Daily game report
 
 on:
   schedule:
-    - cron: "40 14 * * *" # daily, UTC
+    - cron: '0 16 * * *' # daily, UTC
   workflow_dispatch:
 
 permissions:
