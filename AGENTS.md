@@ -7,6 +7,7 @@ Collects itch.io game feeds for market and niche reporting.
 - `gameReport/itch_endpoints.py`: URL lists; `ENDPOINTS` is what runs
 - `gameReport/parse_xml.py`: XML to dict
 - `config.toml`: defines config and output path
+- `scripts/schedule.py`: installs the local cron job, settings in `scripts/cron.toml`
 - `.github/workflows/daily-report.yml`: daily run and data commit
 - `docs/DESIGN.md`: proposed design and open decisions, not current behavior
 

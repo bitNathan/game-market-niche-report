@@ -21,6 +21,23 @@ python -m gameReport
 
 Output is appended to `data/data.jsonl` (set in `config.toml`), one record per feed: `{"timestamp", "url", "data"}`. Set `GAME_REPORT_CONFIG` to use another config file.
 
+## Schedule locally (Linux / WSL)
+
+After the quick start, add a daily cron job with one command from the repo root:
+
+```bash
+.venv/bin/python scripts/schedule.py
+```
+
+The job uses the Python you run this with. It runs daily at 08:50 local time and appends output to `logs/cron.log`.
+
+- Change the time or log path in `scripts/cron.toml`, then run the command again
+- Preview the crontab line: add `--dry-run`
+- Remove the job: add `--remove`
+- Run the command again if you move the repo or the virtual environment (remove the job first if moving the repo)
+
+Cron must be installed and running. On WSL it may not start by itself: run `sudo service cron start`. Runs are skipped while the machine or WSL is shut down, and are not caught up later.
+
 ## Architecture
 
 Target design; see [docs/DESIGN.md](docs/DESIGN.md) for details and open decisions.

@@ -1,0 +1,4 @@
+SCHEDULE = "50 8 * * *"
+
+# Run output is appended here. Relative paths start at the repo root.
+LOG_FILE = "logs/cron.log"
