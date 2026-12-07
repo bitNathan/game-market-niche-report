@@ -2,12 +2,6 @@
 
 Generate a report on indie game trends, market state, and niches.
 
-__Claude Integration:__ _(proposed if an agent is pointed at  this repo)_
-- Generate a blog style report based on the information in `data/`.
-- OR report on how a proposed game ties into this status.
-
-__Minimal Claude Version:__ _i.e. a minimal version of this project_
-- Grabs itch xml pages and rss feeds manually and add rolling reports to a canvas daily
 
 ## Status
 
@@ -37,7 +31,7 @@ Target design; see [docs/DESIGN.md](docs/DESIGN.md) for details and open decisio
 - Create a `.db` release for querying historical data and archive some / all of the report above for the same
 - Claude skills
     - Skim current report, compare with previous, compare JSONL diff, and query db for finding trends based on periodic changes
-    - Ingest a game design / proposal doc and compare with historical date to report on the games potential market, niche, performance, and prior art
+    - Ingest a game design / proposal doc and compare with historical data to report on the games potential market, niche, performance, and prior art
 
 ### Sources
 - use game rss feeds here https://github.com/dante0747/gamebeeper.gg/blob/main/data%2Ffeeds.json
@@ -69,3 +63,23 @@ https://github.com/TMHSDigital/steam-mcp
 
 https://jeffzzq.itch.io/work-life/devlog/788676/work-life-22-tags-on-itch
 
+## Claude
+
+__Claude Integration:__ _(proposed, if an agent is pointed at this repo, may integrate into the report / dashboard later)_
+- Generate a blog style report based on the information in `data/`.
+- OR report on how a proposed game ties into this status.
+
+__Minimal Claude Version:__ _i.e. a minimal version of this project_
+- Grabs itch xml pages and rss feeds manually and add rolling reports to a canvas daily
+
+## [LICENSE](./LICENSE.md)
+
+### itch.io data
+
+Collected feed data comes from itch.io. This project is not affiliated with itch.io, and content remains the property of its publishers.
+
+As read on 2026-12-07 (a summary, not legal advice):
+
+- [Terms of Service](https://itch.io/docs/legal/terms) (updated 2023-04-15): Publishers keep ownership of their content; users' license to use and distribute it is limited to what is "permitted through the functionality of the Service".
+- [Privacy Policy](https://itch.io/docs/legal/privacy-policy) (last modified 2026-03-26): covers itch.io's handling of personal information.
+- [RSS announcement](https://itch.io/updates/rss-feeds-for-browsing-games) (2014-01-07)

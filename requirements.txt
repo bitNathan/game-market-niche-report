@@ -1,6 +1,5 @@
 certifi==2026.11.20
 charset-normalizer==3.5.3
-dotenv==0.9.9
 flake8==7.5.0
 idna==3.21
 mccabe==0.7.0
