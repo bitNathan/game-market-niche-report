@@ -5,8 +5,8 @@ Generate a report on indie game trends, market state, and niches.
 
 ## Status
 
-- __Working:__ fetches itch.io XML feeds and appends them to JSONL, with a GitHub Actions workflow for daily runs
-- __Planned:__ aggregate stats, dashboard, `.db` release, Claude skills, Steam and news sources, and parsing of HTML / JSON endpoints
+- __Working:__ fetches itch.io XML feeds and appends them to JSONL
+- __Planned:__ cron automation, aggregate stats, dashboard, `.db` release, Claude skills, Steam and news sources, and parsing of HTML / JSON endpoints
 
 ## Quick start
 

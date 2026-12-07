@@ -1,8 +1,8 @@
 name: Daily game report
 
 on:
-  schedule:
-    - cron: '50 8 * * *' # daily, UTC
+  # schedule:
+  #   - cron: '50 8 * * *' # daily, UTC
   workflow_dispatch:
 
 permissions:
