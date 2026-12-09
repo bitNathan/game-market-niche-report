@@ -5,12 +5,10 @@ Generate a report on indie game trends, market state, and niches.
 
 ## Status
 
-- __Working:__ fetches itch.io XML feeds and appends them to JSONL
-- __Planned:__ cron automation, aggregate stats, dashboard, `.db` release, Claude skills, Steam and news sources, and parsing of HTML / JSON endpoints
+- __Working:__ fetches itch.io XML feeds and appends them to JSONL on a cron schedule
+- __Planned:__ aggregate stats, dashboard, `.db` release, Claude skills, Steam and news sources, and parsing of HTML / JSON endpoints
 
 ## Quick start
-
-Requires Python 3.11+. Run from the repo root.
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
@@ -23,20 +21,18 @@ Output is appended to `data/data.jsonl` (set in `config.toml`), one record per f
 
 ## Schedule locally (Linux / WSL)
 
-After the quick start, add a daily cron job with one command from the repo root:
+After the quick start, add a daily cron job using:
 
 ```bash
-.venv/bin/python scripts/schedule.py
+scripts/schedule.py
 ```
 
-The job uses the Python you run this with. It runs daily at 08:50 local time and appends output to `logs/cron.log`.
+The job uses the Python you run this with. It runs daily at 04:50 AM local time and appends output to `logs/cron.log`.
 
 - Change the time or log path in `scripts/cron.toml`, then run the command again
 - Preview the crontab line: add `--dry-run`
 - Remove the job: add `--remove`
 - Run the command again if you move the repo or the virtual environment (remove the job first if moving the repo)
-
-Cron must be installed and running. On WSL it may not start by itself: run `sudo service cron start`. Runs are skipped while the machine or WSL is shut down, and are not caught up later.
 
 ## Architecture
 
