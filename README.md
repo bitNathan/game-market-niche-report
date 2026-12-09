@@ -21,11 +21,7 @@ Output is appended to `data/data.jsonl` (set in `config.toml`), one record per f
 
 ## Schedule locally (Linux / WSL)
 
-After the quick start, add a daily cron job using:
-
-```bash
-scripts/schedule.py
-```
+After the quick start, add a daily cron job using `scripts/schedule.py`
 
 The job uses the Python you run this with. It runs daily at 04:50 AM local time and appends output to `logs/cron.log`.
 
